@@ -5,6 +5,8 @@ This project uses Machine Learning to predict the likelihood of heart disease ba
 
 🔗 **Live Demo:** [heartdisease-predictor-app.streamlit.app](https://heartdisease-predictor-app.streamlit.app/)
 
+![App screenshot](app-screenshot.png)
+
 ## Model Comparison
 
 | Model | Accuracy | F1 Score |
