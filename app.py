@@ -67,4 +67,4 @@ if st.button("🔍 Predict"):
         st.error("⚠️ High Risk of Heart Disease")
     else:
         st.success("✅ Low Risk of Heart Disease")
-
+    st.caption("This is a learning project, not a medical diagnosis. Please consult a doctor for health concerns.")
